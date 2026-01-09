@@ -1,0 +1,164 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+html {
+  @apply h-full;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+}
+
+body {
+  @apply h-full;
+  overflow-x: hidden;
+}
+
+#app {
+  @apply h-full;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
+
+/* Card swipe animations */
+.card-stack {
+  @apply relative;
+}
+
+.card-stack > * {
+  @apply absolute inset-0;
+}
+
+/* Streak fire animation */
+.streak-fire {
+  @apply text-sales-fire animate-fire-pulse;
+}
+
+/* Points badge styling */
+.points-badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold;
+  @apply bg-gradient-to-r from-sales-gold to-yellow-500 text-white;
+  @apply shadow-sm;
+}
+
+/* Grade stars */
+.grade-star {
+  @apply transition-colors duration-150 cursor-pointer;
+}
+
+.grade-star-filled {
+  @apply text-sales-gold;
+}
+
+.grade-star-empty {
+  @apply text-gray-300 hover:text-sales-gold/50;
+}
+
+/* Pack progress bar */
+.pack-progress {
+  @apply h-2 bg-gray-200 rounded-full overflow-hidden;
+}
+
+.pack-progress-bar {
+  @apply h-full bg-gradient-to-r from-jello-500 to-jello-600 transition-all duration-300;
+}
+
+/* Mobile-first card styling */
+.org-card {
+  @apply bg-white rounded-2xl shadow-lg overflow-hidden;
+  @apply border border-gray-100;
+}
+
+.org-card-header {
+  @apply px-4 py-3 bg-gradient-to-r from-jello-600 to-jello-500;
+  @apply text-white;
+}
+
+/* Email composer styles */
+.email-composer {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200;
+}
+
+.email-composer-toolbar {
+  @apply flex items-center gap-2 p-2 border-b border-gray-200;
+}
+
+/* Stats card styling */
+.stats-card {
+  @apply bg-white rounded-xl shadow-sm p-4;
+  @apply border border-gray-100;
+}
+
+.stats-value {
+  @apply text-3xl font-bold text-gray-900;
+}
+
+.stats-label {
+  @apply text-sm text-gray-500 mt-1;
+}
+
+/* Leaderboard styling */
+.leaderboard-row {
+  @apply flex items-center gap-3 p-3;
+  @apply border-b border-gray-100 last:border-b-0;
+}
+
+.leaderboard-rank {
+  @apply w-8 h-8 rounded-full flex items-center justify-center;
+  @apply text-sm font-bold;
+}
+
+.leaderboard-rank-1 {
+  @apply bg-sales-gold text-white;
+}
+
+.leaderboard-rank-2 {
+  @apply bg-gray-400 text-white;
+}
+
+.leaderboard-rank-3 {
+  @apply bg-amber-700 text-white;
+}
+
+/* Fade transitions */
+.fade-enter-active,
+.fade-leave-active {
+  @apply transition-opacity duration-200;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  @apply opacity-0;
+}
+
+/* Slide transitions */
+.slide-enter-active,
+.slide-leave-active {
+  @apply transition-transform duration-300 ease-out;
+}
+
+.slide-enter-from {
+  @apply translate-x-full;
+}
+
+.slide-leave-to {
+  @apply -translate-x-full;
+}
+
